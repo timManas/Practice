@@ -24,18 +24,21 @@ class Solution:
         for num in nums:
             numsList = list(str(num))
             numsList.sort()
-            print("     sorted: ", numsList)
             range = abs(int(numsList[0]) - int(numsList[- 1]))
             maxRange = max(maxRange, range)
-            print("         range: ", range, "       maxRange: ", maxRange )
-            dict[num] = range
+
+            temp = []
+            if (range in dict):
+                temp = dict[range]
+            temp.append(num)
+            dict[range] = temp
+        print("dict: ", dict)
 
 
-        for key,val in dict.items():
-            if val == maxRange:
-                count += key
+        lastKeyVal = next(reversed(sorted(dict.items())))
+        print("lastKeyVal: ", lastKeyVal)
 
-
+        count = sum(lastKeyVal[1])
 
         return count
 
