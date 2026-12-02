@@ -5,9 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="47d2ee70-89ba-4264-b517-5d1dddcd6ed0" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/project/src/Lists/FindMissingRepeatedValues/FindMissingRepeatedValues" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/project/src/Lists/FindMissingRepeatedValues/FindMissingRepeatedValues.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/project/src/Lists/FindMissingRepeatedValues/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../Java/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Java/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/project/src/Lists/SumIntegersMaxDigitRange/SumIntegersMaxDigitRange.py" beforeDir="false" afterPath="$PROJECT_DIR$/project/src/Lists/SumIntegersMaxDigitRange/SumIntegersMaxDigitRange.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -111,7 +113,7 @@
     <SUITE FILE_PATH="coverage/Python$ProductOfArrayExceptSelf.coverage" NAME="ProductOfArrayExceptSelf Coverage Results" MODIFIED="1604963524971" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/project/src/Math/ProductOfArrayExceptSelf" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="393" />
+    <option name="cachedIndexableFilesCount" value="396" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileEditorManager">
@@ -292,6 +294,7 @@
     "Python.DivideStrInGroupsSizeK.executor": "Run",
     "Python.FindCommonElementsTwoArray.executor": "Run",
     "Python.FindMissingElements.executor": "Run",
+    "Python.FindMissingRepeatedValues.executor": "Run",
     "Python.KeepMultiFoundValuesByTwo.executor": "Run",
     "Python.MaxPairSumArray.executor": "Run",
     "Python.MaxProductTwoDigits.executor": "Run",
@@ -331,7 +334,7 @@
       <recent name="$PROJECT_DIR$/project/src/Trees/UnivalueBinaryTree" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.SumIntegersMaxDigitRange">
+  <component name="RunManager" selected="Python.FindMissingRepeatedValues">
     <configuration name="CountDigitsDivideNumber" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Python" />
       <option name="ENV_FILES" value="" />
@@ -378,7 +381,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="MaxPairSumArray" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="FindMissingRepeatedValues" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Python" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -387,12 +390,12 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/project/src/Lists/MaxPairSumArray" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/project/src/Lists/FindMissingRepeatedValues" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/project/src/Lists/MaxPairSumArray/MaxPairSumArray.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/project/src/Lists/FindMissingRepeatedValues/FindMissingRepeatedValues.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -448,19 +451,19 @@
       <method v="2" />
     </configuration>
     <list>
+      <item itemvalue="Python.FindMissingRepeatedValues" />
       <item itemvalue="Python.SumIntegersMaxDigitRange" />
       <item itemvalue="Python.CountDigitsDivideNumber" />
       <item itemvalue="Python.RowWithMaxOnes" />
       <item itemvalue="Python.FindCommonElementsTwoArray" />
-      <item itemvalue="Python.MaxPairSumArray" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.FindMissingRepeatedValues" />
         <item itemvalue="Python.SumIntegersMaxDigitRange" />
         <item itemvalue="Python.CountDigitsDivideNumber" />
         <item itemvalue="Python.RowWithMaxOnes" />
         <item itemvalue="Python.FindCommonElementsTwoArray" />
-        <item itemvalue="Python.MaxPairSumArray" />
       </list>
     </recent_temporary>
   </component>
