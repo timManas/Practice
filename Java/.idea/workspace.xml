@@ -6,7 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="0e763d00-feec-4924-8f4e-95c2b179ba57" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Strings/SmallestPanlindromicReArrangement/SmallestPanlindromicReArrangement.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Strings/SmallestPanlindromicReArrangement/SmallestPanlindromicReArrangement.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Python/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Python/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,61 +46,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000107371883507" />
-      <entry key="MS500" value="1.1378053713860985" />
-      <entry key="S2" value="2.692702439890171" />
-      <entry key="S5" value="4.4827172661392325" />
-      <entry key="S10" value="5.672842265605957" />
-      <entry key="S30" value="9.33995625414512" />
-      <entry key="S60" value="13.401710709948663" />
-      <entry key="M2" value="17.471035258171643" />
-      <entry key="M5" value="27.234638941583775" />
-      <entry key="M10" value="42.61612577300659" />
-      <entry key="M15" value="54.96468940019915" />
-      <entry key="M30" value="90.05943919793958" />
-      <entry key="H1" value="193.2339325186768" />
-      <entry key="H2" value="500.7067669299084" />
-      <entry key="H4" value="1301.1931192530178" />
-      <entry key="D1" value="5850.718947543631" />
-      <entry key="W1" value="8449.91237396709" />
+      <entry key="MS100" value="1.038152606304364E-111" />
+      <entry key="MS500" value="6.357000414099108E-23" />
+      <entry key="S2" value="2.823664279937834E-6" />
+      <entry key="S5" value="0.006030109853528001" />
+      <entry key="S10" value="0.07765378228523018" />
+      <entry key="S30" value="0.4278326883498404" />
+      <entry key="S60" value="0.7545833542434481" />
+      <entry key="M2" value="2.1873247711958825" />
+      <entry key="M5" value="12.367409486838357" />
+      <entry key="M10" value="40.54609244201653" />
+      <entry key="M15" value="69.06688265970757" />
+      <entry key="M30" value="135.6408263837856" />
+      <entry key="H1" value="254.16936919438908" />
+      <entry key="H2" value="555.2440340633487" />
+      <entry key="H4" value="1336.6362165545324" />
+      <entry key="D1" value="5918.727053393467" />
+      <entry key="W1" value="8586.170938452911" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="6.654265670034225E-163" />
-      <entry key="MS500" value="3.6696109850730034E-33" />
-      <entry key="S2" value="7.783142945648963E-9" />
-      <entry key="S5" value="5.707711360954712E-4" />
-      <entry key="S10" value="0.023890816982587798" />
-      <entry key="S30" value="0.28802189012563084" />
-      <entry key="S60" value="0.5422542751360914" />
-      <entry key="M2" value="0.9840342418341568" />
-      <entry key="M5" value="4.958353150526267" />
-      <entry key="M10" value="12.506559384778981" />
-      <entry key="M15" value="18.24310617517425" />
-      <entry key="M30" value="31.715884313428724" />
-      <entry key="H1" value="61.35599147453463" />
-      <entry key="H2" value="137.27094282850368" />
-      <entry key="H4" value="323.1379433028926" />
-      <entry key="D1" value="1466.7469633018252" />
-      <entry key="W1" value="2163.9728874716548" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000067648998179" />
+      <entry key="S5" value="1.0085527257859972" />
+      <entry key="S10" value="1.092485448556401" />
+      <entry key="S30" value="1.495576212746328" />
+      <entry key="S60" value="2.2315948922403144" />
+      <entry key="M2" value="4.713560975869019" />
+      <entry key="M5" value="13.585361835856988" />
+      <entry key="M10" value="26.505250433656407" />
+      <entry key="M15" value="37.03510539923133" />
+      <entry key="M30" value="59.78121985113834" />
+      <entry key="H1" value="95.25645376276712" />
+      <entry key="H2" value="172.0121589848161" />
+      <entry key="H4" value="355.4593275888041" />
+      <entry key="D1" value="1507.155510945261" />
+      <entry key="W1" value="2221.425985305927" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.1285144918821717" />
-      <entry key="MS500" value="0.744769897109591" />
-      <entry key="S2" value="2.4326409677053005" />
-      <entry key="S5" value="4.285337222595899" />
-      <entry key="S10" value="5.559641616617613" />
-      <entry key="S30" value="9.544009847303307" />
-      <entry key="S60" value="13.881062893148737" />
-      <entry key="M2" value="18.411628507303515" />
-      <entry key="M5" value="32.15256523191111" />
-      <entry key="M10" value="55.07900963231255" />
-      <entry key="M15" value="73.16619331293202" />
-      <entry key="M30" value="121.73954442444324" />
-      <entry key="H1" value="254.55555397038" />
-      <entry key="H2" value="637.9406844893836" />
-      <entry key="H4" value="1624.2898164246824" />
-      <entry key="D1" value="7317.436387770573" />
-      <entry key="W1" value="10613.879042737772" />
+      <entry key="MS100" value="7.576694453712731E-6" />
+      <entry key="MS500" value="0.0946010495605987" />
+      <entry key="S2" value="0.5545988212150168" />
+      <entry key="S5" value="0.8023737248922425" />
+      <entry key="S10" value="1.0461488056502803" />
+      <entry key="S30" value="1.8619376304249977" />
+      <entry key="S60" value="2.9446465473622583" />
+      <entry key="M2" value="6.860260508186227" />
+      <entry key="M5" value="25.898334447745572" />
+      <entry key="M10" value="66.99178399448017" />
+      <entry key="M15" value="106.04326925296148" />
+      <entry key="M30" value="195.3705876914669" />
+      <entry key="H1" value="349.3814482295247" />
+      <entry key="H2" value="727.2140459745984" />
+      <entry key="H4" value="1692.051948959228" />
+      <entry key="D1" value="7425.8524624738875" />
+      <entry key="W1" value="10807.590573514559" />
     </decayedShown>
   </component>
   <component name="ProjectCodeStyleSettingsMigration">
@@ -117,82 +117,83 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.BinaryTreeTilt.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CheckDivBySumAndProduct.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CheckIfAllCharsHaveEqualOccur.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConcatNonZeroDigit.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CountCommasInRange.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CountElements.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CountEqualDivisiblePairsArr.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CountIntegersEvenDigitsSum.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DivideStrGroupsByK.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FindDistanceBetweenTwoArrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FindFirstPalindromicStrArr.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FindGreatestCommonDivisorArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FindMissingElements.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FindTargetIndicesAfterSort.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FindValidMatrixGivenRowCol.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FlipGame.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FourSum.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IntegerToEnglishWords.executor&quot;: &quot;Run&quot;,
-    &quot;Application.KeepMultiFoundValuesByTwo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.KthDistinctStrArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LargestNumberAtLeastTwiceOthers.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LongestUnCommonSubsequenceI.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MaxLengthSubStrTwoOccr.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MaxProductTwoDigits.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MergeIntervals.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MinCostBuyCandy.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MinDisBetweenThreeElements.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MinElemAftReplDigitSum.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MinNumIncrSubArrFormTarget.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MinNumPushTypeWord.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MinSubSeqNonDecrOrder.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MinTimeTypeSpecTypeWriter.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MinimumPairRemoveSortArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NumAfterDoubleReversal.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NumDaysInMonth.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NumValidWordSentence.executor&quot;: &quot;Run&quot;,
-    &quot;Application.RemoveNthNodeFromLL.executor&quot;: &quot;Run&quot;,
-    &quot;Application.RemovePalindromSubSeq.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ReverseDegreeString.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ReverseStringII.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SeperateDigitsInArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ShortDistanceTargetStrCircArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ShortestCompletingWord.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SmallestDivisibleDigitalProduct.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SmallestIndexWithEqualValue.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SmallestMissingMultipleK.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SmallestPanlindromicReArrangement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SortThePeople.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreeSumClosest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TrappingRainWater.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TwoOfThree.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Unique3DigitEvenNum.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ZigzagConversion.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/timmerz/Projects/Practice/Java&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.BinaryTreeTilt.executor": "Run",
+    "Application.CheckDivBySumAndProduct.executor": "Run",
+    "Application.CheckIfAllCharsHaveEqualOccur.executor": "Run",
+    "Application.ConcatNonZeroDigit.executor": "Run",
+    "Application.CountCommasInRange.executor": "Run",
+    "Application.CountElements.executor": "Run",
+    "Application.CountEqualDivisiblePairsArr.executor": "Run",
+    "Application.CountIntegersEvenDigitsSum.executor": "Run",
+    "Application.DivideStrGroupsByK.executor": "Run",
+    "Application.FindDistanceBetweenTwoArrays.executor": "Run",
+    "Application.FindFirstPalindromicStrArr.executor": "Run",
+    "Application.FindGreatestCommonDivisorArray.executor": "Run",
+    "Application.FindMissingElements.executor": "Run",
+    "Application.FindTargetIndicesAfterSort.executor": "Run",
+    "Application.FindValidMatrixGivenRowCol.executor": "Run",
+    "Application.FlipGame.executor": "Run",
+    "Application.FourSum.executor": "Run",
+    "Application.IntegerToEnglishWords.executor": "Run",
+    "Application.KeepMultiFoundValuesByTwo.executor": "Run",
+    "Application.KthDistinctStrArray.executor": "Run",
+    "Application.LargestNumberAtLeastTwiceOthers.executor": "Run",
+    "Application.LongestUnCommonSubsequenceI.executor": "Run",
+    "Application.MaxLengthSubStrTwoOccr.executor": "Run",
+    "Application.MaxProductTwoDigits.executor": "Run",
+    "Application.MergeIntervals.executor": "Run",
+    "Application.MinCostBuyCandy.executor": "Run",
+    "Application.MinDisBetweenThreeElements.executor": "Run",
+    "Application.MinElemAftReplDigitSum.executor": "Run",
+    "Application.MinNumIncrSubArrFormTarget.executor": "Run",
+    "Application.MinNumPushTypeWord.executor": "Run",
+    "Application.MinSubSeqNonDecrOrder.executor": "Run",
+    "Application.MinTimeTypeSpecTypeWriter.executor": "Run",
+    "Application.MinimumPairRemoveSortArray.executor": "Run",
+    "Application.NumAfterDoubleReversal.executor": "Run",
+    "Application.NumDaysInMonth.executor": "Run",
+    "Application.NumValidWordSentence.executor": "Run",
+    "Application.RemoveNthNodeFromLL.executor": "Run",
+    "Application.RemovePalindromSubSeq.executor": "Run",
+    "Application.ReverseDegreeString.executor": "Run",
+    "Application.ReverseStringII.executor": "Run",
+    "Application.SeperateDigitsInArray.executor": "Run",
+    "Application.ShortDistanceTargetStrCircArray.executor": "Run",
+    "Application.ShortestCompletingWord.executor": "Run",
+    "Application.SmallestDivisibleDigitalProduct.executor": "Run",
+    "Application.SmallestIndexWithEqualValue.executor": "Run",
+    "Application.SmallestMissingMultipleK.executor": "Run",
+    "Application.SmallestPanlindromicReArrangement.executor": "Run",
+    "Application.SortThePeople.executor": "Run",
+    "Application.SwapNodePairs.executor": "Run",
+    "Application.ThreeSumClosest.executor": "Run",
+    "Application.TrappingRainWater.executor": "Run",
+    "Application.TwoOfThree.executor": "Run",
+    "Application.Unique3DigitEvenNum.executor": "Run",
+    "Application.ZigzagConversion.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/timmerz/Projects/Practice/Java",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="LinkedList.MergeNodesInBetweenZeroes" />
@@ -204,14 +205,14 @@
       <recent name="$PROJECT_DIR$/src/main/java/Easy_TwoSets" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="LinkedList.SwapNodePairs" />
       <recent name="LinkedList.RemoveNthNodeFromLL" />
       <recent name="Trees.BinaryTreeTilt" />
       <recent name="Trees.BinaryTreeVerticalOrderTraversal" />
       <recent name="Trees.AllPossibleBinaryTrees" />
-      <recent name="Trees.MaximumBinaryTree" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.SmallestPanlindromicReArrangement">
+  <component name="RunManager" selected="Application.SwapNodePairs">
     <configuration default="true" type="Applet">
       <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
       <method v="2">
@@ -223,20 +224,6 @@
       <option name="VM_PARAMETERS" value="-Xmx512m -Xms256m -XX:MaxPermSize=250m -ea" />
       <option name="PROGRAM_PARAMETERS" />
       <predefined_log_file enabled="true" id="idea.log" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="MinimumPairRemoveSortArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Lists.MinimumPairRemoveSortArray.MinimumPairRemoveSortArray" />
-      <module name="PracticeJava" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Lists.MinimumPairRemoveSortArray.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -297,6 +284,20 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="SwapNodePairs" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="LinkedList.SwapNodePairs.SwapNodePairs" />
+      <module name="PracticeJava" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="LinkedList.SwapNodePairs.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="ThreeSumClosest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Lists.ThreeSumClosest.ThreeSumClosest" />
       <module name="PracticeJava" />
@@ -335,11 +336,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.SwapNodePairs" />
         <item itemvalue="Application.SmallestPanlindromicReArrangement" />
         <item itemvalue="Application.RemoveNthNodeFromLL" />
         <item itemvalue="Application.ThreeSumClosest" />
         <item itemvalue="Application.ReverseDegreeString" />
-        <item itemvalue="Application.MinimumPairRemoveSortArray" />
       </list>
     </recent_temporary>
   </component>
